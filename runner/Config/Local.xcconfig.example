@@ -1,0 +1,8 @@
+// Copy to Local.xcconfig (gitignored) to build the runner for a physical iPhone.
+// DuoBridge's CLI can pass the same values from .duobridge/config.json instead.
+
+// Your Apple developer team id (Xcode > Settings > Accounts, or the Membership page).
+DEVELOPMENT_TEAM = ABCDE12345
+
+// Optional: a prefix your team can sign, if dev.duobridge isn't usable.
+// DUOBRIDGE_BUNDLE_PREFIX = com.example.duobridge

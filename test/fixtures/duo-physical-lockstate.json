@@ -1,0 +1,11 @@
+{
+  "info": {
+    "outcome": "success",
+    "jsonVersion": 6
+  },
+  "result": {
+    "deviceIdentifier": "00000000-0000-5000-8000-000000000000",
+    "passcodeRequired": true,
+    "unlockedSinceBoot": true
+  }
+}

@@ -1,0 +1,7 @@
+All four calls are done, so here are the results.
+
+- `simulator_fold` (unfolded): hinge angle 180°, inner display active. It succeeded.
+- `simulator_state`: hinge angle 180° (unfolded), inner display active. It succeeded.
+- `simulator_screenshot` (inner): inner display, 2853x2007 PNG. It succeeded.
+- `simulator_fold` (folded): hinge angle 0°, outer display active. It succeeded.
+- `simulator_screenshot` (outer): outer display, 1398x2034 PNG. It succeeded.

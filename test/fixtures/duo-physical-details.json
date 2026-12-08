@@ -1,0 +1,42 @@
+{
+  "info": {
+    "outcome": "success",
+    "jsonVersion": 6,
+    "note": "devicectl device info details, physical iPhone Duo; trimmed to the fields DuoBridge reads, ids replaced"
+  },
+  "result": {
+    "identifier": "00000000-0000-5000-8000-000000000000",
+    "connectionProperties": {
+      "pairingState": "paired",
+      "transportType": "localNetwork",
+      "tunnelIPAddress": "fd00:1:2::1",
+      "tunnelState": "connected",
+      "tunnelTransportProtocol": "tcp"
+    },
+    "deviceProperties": {
+      "bootState": "booted",
+      "ddiServicesAvailable": true,
+      "developerModeStatus": "enabled",
+      "name": "Test iPhone",
+      "osBuildUpdate": "24C00000",
+      "osVersionNumber": "27.2"
+    },
+    "hardwareProperties": {
+      "deviceType": "iPhone",
+      "marketingName": "iPhone",
+      "platform": "iOS",
+      "productType": "iPhone19,4",
+      "reality": "physical",
+      "udid": "00000000-0000000000000000"
+    },
+    "properties": {
+      "connection": {
+        "pairingState": "paired",
+        "state": "connected",
+        "transportType": "localNetwork",
+        "tunnelIPAddressString": "fd00:1:2::1",
+        "tunnelTransportProtocol": "tcp"
+      }
+    }
+  }
+}

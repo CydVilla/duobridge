@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "result": {
+    "targetAngle": 0,
+    "angle": 0,
+    "posture": "folded",
+    "activeDisplay": "outer",
+    "verified": [
+      "CoreMotion reported 0° after sending 0°",
+      "devicectl: outer display (LCD) active, backlight activeOn",
+      "re-read hinge angle: 0°"
+    ]
+  }
+}

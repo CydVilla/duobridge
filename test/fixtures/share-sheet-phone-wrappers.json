@@ -1,0 +1,31 @@
+{
+  "about": "What the app's tree held under the share sheet's container on a physical iPhone Duo (folded, Safari's share sheet, 2026-11-29), from two full snapshots: shapes only (types, frames, whether an element carried a label, identifier, value or placeholder). The sheet itself showed fully on screen (people row, apps row, actions). Frames in screen points; the container and the window were both (0,0 466x678).",
+  "screen": [0, 0, 466, 678],
+  "container": [0, 0, 466, 678],
+  "shapes": [
+    {
+      "name": "three wrappers, the last off screen at 0x0",
+      "children": [
+        { "type": "other", "text": false, "frame": [0, 0, 466, 678], "children": [
+          { "type": "other", "text": false, "frame": [0, 0, 466, 678], "children": [
+            { "type": "other", "text": false, "frame": [0, 0, 0, 0], "children": [] }
+          ] }
+        ] }
+      ]
+    },
+    {
+      "name": "five wrappers, all the container's size",
+      "children": [
+        { "type": "other", "text": false, "frame": [0, 0, 466, 678], "children": [
+          { "type": "other", "text": false, "frame": [0, 0, 466, 678], "children": [
+            { "type": "other", "text": false, "frame": [0, 0, 466, 678], "children": [
+              { "type": "other", "text": false, "frame": [0, 0, 466, 678], "children": [
+                { "type": "other", "text": false, "frame": [0, 0, 466, 678], "children": [] }
+              ] }
+            ] }
+          ] }
+        ] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+Test Case '-[DuoBridgeDemoUITests.DuoHelperUITests testFoldAndUnfold]' started.
+DUOBRIDGE-HUMAN-REQUEST {"action":"fold","degrees":0,"id":"6dd5e6d6","message":"fold the iPhone Duo closed","posture":"folded","request":"Please fold the Duo fully closed","timeoutSeconds":20}
+DUOBRIDGE-HUMAN-DONE {"action":"fold","angle":0,"id":"6dd5e6d6","orientation":"portrait"}
+DUOBRIDGE-HUMAN-REQUEST {"action":"unfold","degrees":180,"id":"6e29d700","message":"open the iPhone Duo flat","posture":"flat","request":"Please open the Duo fully flat, like a tablet, and leave it there","timeoutSeconds":20}
+DUOBRIDGE-HUMAN-TIMEOUT {"action":"unfold","id":"6e29d700"}
+Test Case '-[DuoBridgeDemoUITests.DuoHelperUITests testFoldAndUnfold]' skipped (28.275 seconds).
+Test Case '-[DuoBridgeDemoUITests.DuoHelperUITests testNoHingeSaysSo]' started.
+Test Case '-[DuoBridgeDemoUITests.DuoHelperUITests testNoHingeSaysSo]' skipped (0.081 seconds).

@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "result": {
+    "path": "/path/to/duobridge/docs/proof/unfolded-inner.png",
+    "display": {
+      "role": "inner",
+      "name": "LCD-1",
+      "uniqueId": "00000000-0000-0000-0000-000000000002",
+      "width": 2007,
+      "height": 2853,
+      "active": true,
+      "backlight": "activeOn",
+      "orientation": "rot90"
+    },
+    "width": 2853,
+    "height": 2007,
+    "lit": true,
+    "verified": [
+      "PNG written (5054239 bytes)",
+      "size 2853x2007 matches the inner display (LCD-1) at rot90",
+      "image has content (100% non-black)"
+    ],
+    "warnings": []
+  }
+}

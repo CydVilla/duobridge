@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "result": {
+    "xcodeVersion": "27.1",
+    "xcodeBuild": "27A0000",
+    "developerDir": "/Applications/Xcode.app/Contents/Developer",
+    "simctlDisplaySelection": true,
+    "devicectlDisplays": true,
+    "iphonesimulatorSdk": "/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk",
+    "foldableDeviceTypes": [
+      "com.apple.CoreSimulator.SimDeviceType.iPhone-Duo"
+    ],
+    "problems": []
+  }
+}

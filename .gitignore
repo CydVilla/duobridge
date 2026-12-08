@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.duobridge/
+
+# Runner: machine-specific signing settings
+runner/Config/Local.xcconfig
+# Xcode user state
+xcuserdata/
+window/.build/
+window/build/

@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "result": [
+    {
+      "udid": "00000000-0000-4000-8000-000000000000",
+      "name": "duobridge-compat Duo",
+      "state": "Booted",
+      "runtime": "iOS-27-1",
+      "deviceTypeIdentifier": "com.apple.CoreSimulator.SimDeviceType.iPhone-Duo",
+      "isAvailable": true,
+      "backend": "duo-direct",
+      "foldable": true
+    }
+  ]
+}

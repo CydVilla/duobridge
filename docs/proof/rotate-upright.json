@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "result": {
+    "targetOrientation": "landscape-left",
+    "orientation": "landscape-left",
+    "interfaceOrientation": "portrait",
+    "activeDisplay": "inner",
+    "displayRotation": "rot0",
+    "layout": "portrait",
+    "uiFollowed": true,
+    "verified": [
+      "CoreMotion reported landscape-left after sending landscape-left",
+      "re-read device orientation: landscape-left",
+      "devicectl: inner display (LCD-1) at rot0",
+      "SpringBoard interface orientation: portrait",
+      "screenshot 2007x2853: portrait UI on the inner display"
+    ],
+    "warnings": []
+  }
+}

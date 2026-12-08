@@ -1,0 +1,4 @@
+DUOBRIDGE-HUMAN-REQUEST {"action":"allow-notifications","id":"d4c3b2a1","message":"allow notifications","request":"Please tap Allow when the phone asks whether DuoBridge may send notifications","timeoutSeconds":240}
+DUOBRIDGE-HUMAN-TIMEOUT {"action":"allow-notifications","authorization":"denied","id":"d4c3b2a1"}
+DUOBRIDGE-HUMAN-REQUEST {"action":"fold","degrees":0,"id":"b8a7f6e5","message":"fold the iPhone Duo closed","posture":"folded","request":"Please fold the Duo fully closed","timeoutSeconds":240}
+DUOBRIDGE-HUMAN-DONE {"action":"fold","angle":0.4,"id":"b8a7f6e5","orientation":"portrait"}

@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "result": {
+    "udid": "00000000-0000-4000-8000-000000000000",
+    "name": "duobridge-compat Duo",
+    "state": "Booted",
+    "runtime": "iOS-27-1",
+    "deviceType": "com.apple.CoreSimulator.SimDeviceType.iPhone-Duo",
+    "backend": "duo-direct",
+    "foldable": true,
+    "hinge": {
+      "angle": 0,
+      "posture": "folded"
+    },
+    "orientation": {
+      "device": "portrait",
+      "interface": "portrait"
+    },
+    "displays": [
+      {
+        "role": "outer",
+        "name": "LCD",
+        "uniqueId": "00000000-0000-4000-8000-000000000000",
+        "width": 1398,
+        "height": 2034,
+        "active": true,
+        "backlight": "activeOn",
+        "orientation": "rot0"
+      },
+      {
+        "role": "inner",
+        "name": "LCD-1",
+        "uniqueId": "00000000-0000-4000-8000-000000000000",
+        "width": 2007,
+        "height": 2853,
+        "active": false,
+        "backlight": "activeOn",
+        "orientation": "rot90"
+      }
+    ],
+    "activeDisplay": "outer"
+  }
+}

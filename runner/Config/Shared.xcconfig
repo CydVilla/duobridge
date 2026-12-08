@@ -1,0 +1,13 @@
+// Settings shared by the runner, its host app and the demo app.
+// Machine-specific values (your development team, a different bundle-id prefix) go in
+// Local.xcconfig next to this file. It is gitignored; copy Local.xcconfig.example to start.
+
+// Bundle ids: <prefix>.runner, <prefix>.runner.uitests(.xctrunner) and <prefix>.demo.
+DUOBRIDGE_BUNDLE_PREFIX = dev.duobridge
+
+CODE_SIGN_STYLE = Automatic
+CODE_SIGN_IDENTITY[sdk=iphonesimulator*] = -
+// One architecture is enough for a simulator build on this Mac.
+ARCHS[sdk=iphonesimulator*] = arm64
+
+#include? "Local.xcconfig"

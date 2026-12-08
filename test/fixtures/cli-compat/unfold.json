@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "result": {
+    "targetAngle": 180,
+    "angle": 180,
+    "posture": "unfolded",
+    "activeDisplay": "inner",
+    "verified": [
+      "CoreMotion reported 170\u00b0 after sending 170\u00b0",
+      "devicectl: inner display (LCD-1) active, backlight activeOn",
+      "CoreMotion reported 180\u00b0 after sending 180\u00b0",
+      "devicectl: inner display (LCD-1) active, backlight activeOn",
+      "re-read hinge angle: 180\u00b0"
+    ]
+  }
+}

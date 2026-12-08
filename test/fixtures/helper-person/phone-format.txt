@@ -1,0 +1,14 @@
+Test Case '-[DuoBridgeDemoUITests.DuoHelperUITests testAPersonAnswers]' started.
+DUOBRIDGE-HUMAN-REQUEST {"action":"allow-notifications","id":"a1b2c3d4","message":"allow notifications","request":"Please tap Allow when the phone asks whether DuoBridge may send notifications","timeoutSeconds":240}
+DUOBRIDGE-HUMAN-DONE {"action":"allow-notifications","authorization":"authorized","id":"a1b2c3d4"}
+DUOBRIDGE-HUMAN-REQUEST {"action":"fold","degrees":0,"id":"e5f6a7b8","message":"fold the iPhone Duo closed","posture":"folded","request":"Please fold the Duo fully closed","timeoutSeconds":240}
+DUOBRIDGE-HUMAN-NOTICE {"id":"e5f6a7b8","seen":true,"shown":1}
+some other xcodebuild output in between
+DUOBRIDGE-HUMAN-NOTICE {"id":"e5f6a7b8","seen":true,"shown":2}
+DUOBRIDGE-HUMAN-DONE {"action":"fold","angle":0,"id":"e5f6a7b8","orientation":"portrait"}
+DUOBRIDGE-HUMAN-REQUEST {"action":"unfold","degrees":180,"id":"c9d0e1f2","message":"open the iPhone Duo flat","posture":"flat","request":"Please open the Duo fully flat, like a tablet, and leave it there","timeoutSeconds":240}
+DUOBRIDGE-HUMAN-NOTICE {"id":"c9d0e1f2","seen":false,"shown":1}
+DUOBRIDGE-HUMAN-DONE {"action":"unfold","confirmed":"opened","id":"c9d0e1f2"}
+DUOBRIDGE-HUMAN-REQUEST {"action":"hinge","degrees":90,"id":"0a1b2c3d","message":"open the iPhone Duo to about 90°","posture":"half-open","request":"Please open the Duo part way","timeoutSeconds":240}
+DUOBRIDGE-HUMAN-NOTICE {"id":"0a1b2c3d","seen":true,"shown":1}
+Test Case '-[DuoBridgeDemoUITests.DuoHelperUITests testAPersonAnswers]' passed (61.200 seconds).

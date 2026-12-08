@@ -1,0 +1,4 @@
+DUOBRIDGE-HUMAN-NOTICE {"permission":"unknown"}
+DUOBRIDGE-HUMAN-REQUEST {"action":"fold","degrees":0,"firstWait":30,"id":"f1e2d3c4","message":"fold the iPhone Duo closed","posture":"folded","request":"Please fold the Duo fully closed, but first wait until this request shows a second time (about 30 s)","timeoutSeconds":240}
+DUOBRIDGE-HUMAN-NOTICE {"id":"f1e2d3c4","seen":false,"shown":1}
+DUOBRIDGE-HUMAN-DONE {"action":"fold","angle":0,"id":"f1e2d3c4","orientation":"portrait"}

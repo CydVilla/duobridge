@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "result": {
+    "targetAngle": 100,
+    "angle": 100,
+    "posture": "partial",
+    "activeDisplay": "inner",
+    "verified": [
+      "CoreMotion reported 100\u00b0 after sending 100\u00b0",
+      "re-read hinge angle: 100\u00b0"
+    ]
+  }
+}

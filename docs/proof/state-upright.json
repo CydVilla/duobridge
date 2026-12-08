@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "result": {
+    "udid": "00000000-0000-0000-0000-000000000000",
+    "name": "Rotate Duo",
+    "state": "Booted",
+    "runtime": "iOS-27-1",
+    "deviceType": "com.apple.CoreSimulator.SimDeviceType.iPhone-Duo",
+    "backend": "duo-direct",
+    "foldable": true,
+    "hinge": {
+      "angle": 180,
+      "posture": "unfolded"
+    },
+    "orientation": {
+      "device": "landscape-left",
+      "interface": "portrait"
+    },
+    "displays": [
+      {
+        "role": "outer",
+        "name": "LCD",
+        "uniqueId": "00000000-0000-0000-0000-000000000001",
+        "width": 1398,
+        "height": 2034,
+        "active": false,
+        "backlight": "off",
+        "orientation": "rot0"
+      },
+      {
+        "role": "inner",
+        "name": "LCD-1",
+        "uniqueId": "00000000-0000-0000-0000-000000000002",
+        "width": 2007,
+        "height": 2853,
+        "active": true,
+        "backlight": "activeOn",
+        "orientation": "rot0"
+      }
+    ],
+    "activeDisplay": "inner"
+  }
+}

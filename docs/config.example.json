@@ -1,0 +1,19 @@
+{
+  "defaultDevice": "00000000-0000-0000-0000-000000000000",
+  "physicalDevices": [{ "id": "00000000-0000-0000-0000-000000000000", "label": "duo" }],
+  "developmentTeam": "ABCDE12345",
+  "bundlePrefix": "dev.duobridge",
+  "allow": ["com.example.yourapp"],
+  "readThrough": [],
+  "readThroughPhones": ["duo"],
+  "testProjects": ["/Users/you/Projects/YourApp/YourApp.xcodeproj"],
+  "xcode": { "27.2": "/Applications/Xcode-27.2.app" },
+  "idleSeconds": 1800,
+  "allowProvisioningUpdates": false,
+  "notifyOnPhone": true,
+  "phoneReminderSeconds": 30,
+  "relayFile": "~/duobridge-relay.log",
+  "requestWindow": true,
+  "runsDir": "~/Library/Caches/duobridge/runs",
+  "withholdTypedText": false
+}

@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "result": {
+    "path": "/path/to/duobridge/docs/proof/folded-outer.png",
+    "display": {
+      "role": "outer",
+      "name": "LCD",
+      "uniqueId": "00000000-0000-0000-0000-000000000001",
+      "width": 1398,
+      "height": 2034,
+      "active": true,
+      "backlight": "activeOn",
+      "orientation": "rot0"
+    },
+    "width": 1398,
+    "height": 2034,
+    "lit": true,
+    "verified": [
+      "PNG written (3376441 bytes)",
+      "size 1398x2034 matches the outer display (LCD) at rot0",
+      "image has content (100% non-black)"
+    ],
+    "warnings": []
+  }
+}

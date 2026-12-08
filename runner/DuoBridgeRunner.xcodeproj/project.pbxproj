@@ -1,0 +1,549 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		DB1000000000000000000301 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DB1000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DB1000000000000000000101;
+			remoteInfo = DuoBridgeRunnerHost;
+		};
+		DB1000000000000000000302 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DB1000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DB1000000000000000000103;
+			remoteInfo = DuoBridgeDemo;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		DB1000000000000000000401 /* DuoBridgeRunnerHost.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DuoBridgeRunnerHost.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DB1000000000000000000402 /* DuoBridgeRunner.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DuoBridgeRunner.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DB1000000000000000000403 /* DuoBridgeDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DuoBridgeDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DB1000000000000000000405 /* DuoBridgeDemoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DuoBridgeDemoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DB1000000000000000000404 /* Shared.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Shared.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		DB1000000000000000000501 /* Host */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Host;
+			sourceTree = "<group>";
+		};
+		DB1000000000000000000502 /* Runner */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Runner;
+			sourceTree = "<group>";
+		};
+		DB1000000000000000000503 /* DemoApp */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DemoApp;
+			sourceTree = "<group>";
+		};
+		DB1000000000000000000504 /* DemoUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DemoUITests;
+			sourceTree = "<group>";
+		};
+		DB1000000000000000000505 /* xctest */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			name = xctest;
+			path = ../xctest;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DB1000000000000000000601 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB1000000000000000000602 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB1000000000000000000603 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB1000000000000000000604 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DB1000000000000000000701 = {
+			isa = PBXGroup;
+			children = (
+				DB1000000000000000000703 /* Config */,
+				DB1000000000000000000501 /* Host */,
+				DB1000000000000000000502 /* Runner */,
+				DB1000000000000000000503 /* DemoApp */,
+				DB1000000000000000000504 /* DemoUITests */,
+				DB1000000000000000000505 /* xctest */,
+				DB1000000000000000000702 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DB1000000000000000000702 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DB1000000000000000000401 /* DuoBridgeRunnerHost.app */,
+				DB1000000000000000000402 /* DuoBridgeRunner.xctest */,
+				DB1000000000000000000403 /* DuoBridgeDemo.app */,
+				DB1000000000000000000405 /* DuoBridgeDemoUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DB1000000000000000000703 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				DB1000000000000000000404 /* Shared.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DB1000000000000000000101 /* DuoBridgeRunnerHost */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DB1000000000000000000902 /* Build configuration list for PBXNativeTarget "DuoBridgeRunnerHost" */;
+			buildPhases = (
+				DB1000000000000000000801 /* Sources */,
+				DB1000000000000000000601 /* Frameworks */,
+				DB1000000000000000000803 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				DB1000000000000000000501 /* Host */,
+			);
+			name = DuoBridgeRunnerHost;
+			productName = DuoBridgeRunnerHost;
+			productReference = DB1000000000000000000401 /* DuoBridgeRunnerHost.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DB1000000000000000000102 /* DuoBridgeRunner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DB1000000000000000000903 /* Build configuration list for PBXNativeTarget "DuoBridgeRunner" */;
+			buildPhases = (
+				DB1000000000000000000802 /* Sources */,
+				DB1000000000000000000602 /* Frameworks */,
+				DB1000000000000000000804 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DB1000000000000000000201 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				DB1000000000000000000502 /* Runner */,
+			);
+			name = DuoBridgeRunner;
+			productName = DuoBridgeRunner;
+			productReference = DB1000000000000000000402 /* DuoBridgeRunner.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		DB1000000000000000000103 /* DuoBridgeDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DB1000000000000000000904 /* Build configuration list for PBXNativeTarget "DuoBridgeDemo" */;
+			buildPhases = (
+				DB1000000000000000000805 /* Sources */,
+				DB1000000000000000000603 /* Frameworks */,
+				DB1000000000000000000806 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				DB1000000000000000000503 /* DemoApp */,
+			);
+			name = DuoBridgeDemo;
+			productName = DuoBridgeDemo;
+			productReference = DB1000000000000000000403 /* DuoBridgeDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DB1000000000000000000104 /* DuoBridgeDemoUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DB1000000000000000000905 /* Build configuration list for PBXNativeTarget "DuoBridgeDemoUITests" */;
+			buildPhases = (
+				DB1000000000000000000807 /* Sources */,
+				DB1000000000000000000604 /* Frameworks */,
+				DB1000000000000000000808 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DB1000000000000000000202 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				DB1000000000000000000504 /* DemoUITests */,
+				DB1000000000000000000505 /* xctest */,
+			);
+			name = DuoBridgeDemoUITests;
+			productName = DuoBridgeDemoUITests;
+			productReference = DB1000000000000000000405 /* DuoBridgeDemoUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DB1000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2710;
+				LastUpgradeCheck = 2710;
+				TargetAttributes = {
+					DB1000000000000000000101 = {
+						CreatedOnToolsVersion = 27.1;
+					};
+					DB1000000000000000000102 = {
+						CreatedOnToolsVersion = 27.1;
+						TestTargetID = DB1000000000000000000101;
+					};
+					DB1000000000000000000103 = {
+						CreatedOnToolsVersion = 27.1;
+					};
+					DB1000000000000000000104 = {
+						CreatedOnToolsVersion = 27.1;
+						TestTargetID = DB1000000000000000000103;
+					};
+				};
+			};
+			buildConfigurationList = DB1000000000000000000901 /* Build configuration list for PBXProject "DuoBridgeRunner" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DB1000000000000000000701;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DB1000000000000000000702 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DB1000000000000000000101 /* DuoBridgeRunnerHost */,
+				DB1000000000000000000102 /* DuoBridgeRunner */,
+				DB1000000000000000000103 /* DuoBridgeDemo */,
+				DB1000000000000000000104 /* DuoBridgeDemoUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DB1000000000000000000803 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB1000000000000000000804 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB1000000000000000000806 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB1000000000000000000808 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DB1000000000000000000801 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB1000000000000000000802 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB1000000000000000000805 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB1000000000000000000807 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DB1000000000000000000201 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DB1000000000000000000101 /* DuoBridgeRunnerHost */;
+			targetProxy = DB1000000000000000000301 /* PBXContainerItemProxy */;
+		};
+		DB1000000000000000000202 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DB1000000000000000000103 /* DuoBridgeDemo */;
+			targetProxy = DB1000000000000000000302 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		DB1000000000000000000A01 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DB1000000000000000000404 /* Shared.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		DB1000000000000000000A02 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DB1000000000000000000404 /* Shared.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DB1000000000000000000A03 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(DUOBRIDGE_BUNDLE_PREFIX).runner";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+			};
+			name = Debug;
+		};
+		DB1000000000000000000A04 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(DUOBRIDGE_BUNDLE_PREFIX).runner";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+			};
+			name = Release;
+		};
+		DB1000000000000000000A05 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(DUOBRIDGE_BUNDLE_PREFIX).runner.uitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = DuoBridgeRunnerHost;
+			};
+			name = Debug;
+		};
+		DB1000000000000000000A06 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(DUOBRIDGE_BUNDLE_PREFIX).runner.uitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = DuoBridgeRunnerHost;
+			};
+			name = Release;
+		};
+		DB1000000000000000000A07 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "DuoBridge Demo";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Only to show a system alert in DuoBridge's tests. The location isn't used.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(DUOBRIDGE_BUNDLE_PREFIX).demo";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+			};
+			name = Debug;
+		};
+		DB1000000000000000000A08 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "DuoBridge Demo";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Only to show a system alert in DuoBridge's tests. The location isn't used.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(DUOBRIDGE_BUNDLE_PREFIX).demo";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+			};
+			name = Release;
+		};
+		DB1000000000000000000A09 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(DUOBRIDGE_BUNDLE_PREFIX).demo.uitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = DuoBridgeDemo;
+			};
+			name = Debug;
+		};
+		DB1000000000000000000A0A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(DUOBRIDGE_BUNDLE_PREFIX).demo.uitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = DuoBridgeDemo;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		DB1000000000000000000901 /* Build configuration list for PBXProject "DuoBridgeRunner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DB1000000000000000000A01 /* Debug */,
+				DB1000000000000000000A02 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DB1000000000000000000902 /* Build configuration list for PBXNativeTarget "DuoBridgeRunnerHost" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DB1000000000000000000A03 /* Debug */,
+				DB1000000000000000000A04 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DB1000000000000000000903 /* Build configuration list for PBXNativeTarget "DuoBridgeRunner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DB1000000000000000000A05 /* Debug */,
+				DB1000000000000000000A06 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DB1000000000000000000904 /* Build configuration list for PBXNativeTarget "DuoBridgeDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DB1000000000000000000A07 /* Debug */,
+				DB1000000000000000000A08 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DB1000000000000000000905 /* Build configuration list for PBXNativeTarget "DuoBridgeDemoUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DB1000000000000000000A09 /* Debug */,
+				DB1000000000000000000A0A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DB1000000000000000000001 /* Project object */;
+}

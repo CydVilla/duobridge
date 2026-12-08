@@ -1,0 +1,47 @@
+{
+  "name": "duobridge",
+  "version": "0.2.0",
+  "description": "CLI and local MCP server that let agents drive and test iOS apps on simulators and physical iPhones, including folding the iPhone Duo.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "duobridge": "dist/cli.js",
+    "duobridge-mcp": "dist/mcp.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "os": [
+    "darwin"
+  ],
+  "scripts": {
+    "build": "tsc -p . && chmod +x dist/cli.js dist/mcp.js",
+    "typecheck": "tsc -p . --noEmit",
+    "test": "npm run test:device && npm run test:compat && npm run test:helper && npm run test:sheet && npm run test:window-feed",
+    "test:helper": "node scripts/helper-decisions-test.mjs",
+    "test:device": "node scripts/device-selftest.mjs",
+    "test:compat": "node test/cli-compat.mjs",
+    "e2e": "scripts/e2e.sh",
+    "e2e:xctest": "scripts/e2e-xctest.sh",
+    "e2e:device": "node scripts/e2e-device.mjs",
+    "check:hardware": "node scripts/hardware-check.mjs",
+    "skill:install": "node scripts/install-skill.mjs",
+    "e2e:faults": "node scripts/e2e-faults.mjs",
+    "e2e:share": "node scripts/e2e-share-sheet.mjs",
+    "test:golden": "node test/cli-golden.mjs compare",
+    "test:sheet": "node scripts/share-sheet-rules-test.mjs",
+    "test:window-feed": "node scripts/request-window-test.mjs",
+    "test:window": "swift test --package-path window",
+    "window:build": "window/build.sh",
+    "window:replay": "node scripts/request-window-replay.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "typescript": "^5.9.0"
+  }
+}

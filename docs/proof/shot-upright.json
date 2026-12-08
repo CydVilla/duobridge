@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "result": {
+    "path": "/path/to/duobridge/docs/proof/upright-inner.png",
+    "display": {
+      "role": "inner",
+      "name": "LCD-1",
+      "uniqueId": "00000000-0000-0000-0000-000000000002",
+      "width": 2007,
+      "height": 2853,
+      "active": true,
+      "backlight": "activeOn",
+      "orientation": "rot0"
+    },
+    "width": 2007,
+    "height": 2853,
+    "lit": true,
+    "verified": [
+      "PNG written (6289909 bytes)",
+      "size 2007x2853 matches the inner display (LCD-1) at rot0",
+      "image has content (100% non-black)"
+    ],
+    "warnings": []
+  }
+}

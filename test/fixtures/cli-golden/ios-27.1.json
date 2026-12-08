@@ -1,0 +1,271 @@
+{
+  "recordedWith": "master's build",
+  "runtime": "see the file name",
+  "answers": [
+    {
+      "step": "fold -d @",
+      "exit": 0,
+      "json": {
+        "ok": true,
+        "result": {
+          "targetAngle": 0,
+          "angle": 0,
+          "posture": "folded",
+          "activeDisplay": "outer",
+          "verified": [
+            "CoreMotion reported 0° after sending 0°",
+            "devicectl: outer display (LCD) active, backlight activeOn",
+            "re-read hinge angle: 0°"
+          ]
+        }
+      }
+    },
+    {
+      "step": "state -d @",
+      "exit": 0,
+      "json": {
+        "ok": true,
+        "result": {
+          "udid": "<udid>",
+          "name": "duobridge-next Duo 27.1",
+          "state": "Booted",
+          "runtime": "iOS-27-1",
+          "deviceType": "com.apple.CoreSimulator.SimDeviceType.iPhone-Duo",
+          "backend": "duo-direct",
+          "foldable": true,
+          "hinge": {
+            "angle": 0,
+            "posture": "folded"
+          },
+          "orientation": {
+            "device": "portrait",
+            "interface": "portrait"
+          },
+          "displays": [
+            {
+              "role": "outer",
+              "name": "LCD",
+              "uniqueId": "<id>",
+              "width": 1398,
+              "height": 2034,
+              "active": true,
+              "backlight": "activeOn",
+              "orientation": "rot0"
+            },
+            {
+              "role": "inner",
+              "name": "LCD-1",
+              "uniqueId": "<id>",
+              "width": 2007,
+              "height": 2853,
+              "active": false,
+              "backlight": "activeOn",
+              "orientation": "rot90"
+            }
+          ],
+          "activeDisplay": "outer"
+        }
+      }
+    },
+    {
+      "step": "screenshot -o folded.png -d @",
+      "exit": 0,
+      "json": {
+        "ok": true,
+        "result": {
+          "path": "folded.png",
+          "display": {
+            "role": "outer",
+            "name": "LCD",
+            "uniqueId": "<id>",
+            "width": 1398,
+            "height": 2034,
+            "active": true,
+            "backlight": "activeOn",
+            "orientation": "rot0"
+          },
+          "width": 1398,
+          "height": 2034,
+          "lit": true,
+          "verified": [
+            "PNG written (<n> bytes)",
+            "size 1398x2034 matches the outer display (LCD) at rot0",
+            "image has content (100% non-black)"
+          ],
+          "warnings": []
+        }
+      }
+    },
+    {
+      "step": "unfold -d @",
+      "exit": 0,
+      "json": {
+        "ok": true,
+        "result": {
+          "targetAngle": 180,
+          "angle": 180,
+          "posture": "unfolded",
+          "activeDisplay": "inner",
+          "verified": [
+            "CoreMotion reported 170° after sending 170°",
+            "devicectl: inner display (LCD-1) active, backlight activeOn",
+            "CoreMotion reported 180° after sending 180°",
+            "devicectl: inner display (LCD-1) active, backlight activeOn",
+            "re-read hinge angle: 180°"
+          ]
+        }
+      }
+    },
+    {
+      "step": "hinge 100 -d @",
+      "exit": 0,
+      "json": {
+        "ok": true,
+        "result": {
+          "targetAngle": 100,
+          "angle": 100,
+          "posture": "partial",
+          "activeDisplay": "inner",
+          "verified": [
+            "CoreMotion reported 100° after sending 100°",
+            "devicectl: inner display (LCD-1) active, backlight activeOn",
+            "re-read hinge angle: 100°"
+          ]
+        }
+      }
+    },
+    {
+      "step": "unfold -d @",
+      "exit": 0,
+      "json": {
+        "ok": true,
+        "result": {
+          "targetAngle": 180,
+          "angle": 180,
+          "posture": "unfolded",
+          "activeDisplay": "inner",
+          "verified": [
+            "CoreMotion reported 170° after sending 170°",
+            "devicectl: inner display (LCD-1) active, backlight activeOn",
+            "CoreMotion reported 180° after sending 180°",
+            "devicectl: inner display (LCD-1) active, backlight activeOn",
+            "re-read hinge angle: 180°"
+          ]
+        }
+      }
+    },
+    {
+      "step": "rotate landscape-left -d @",
+      "exit": 0,
+      "json": {
+        "ok": true,
+        "result": {
+          "targetOrientation": "landscape-left",
+          "orientation": "landscape-left",
+          "interfaceOrientation": "portrait",
+          "activeDisplay": "inner",
+          "displayRotation": "rot0",
+          "layout": "portrait",
+          "uiFollowed": true,
+          "verified": [
+            "CoreMotion reported landscape-left after sending landscape-left",
+            "re-read device orientation: landscape-left",
+            "devicectl: inner display (LCD-1) at rot0",
+            "SpringBoard interface orientation: portrait",
+            "screenshot 2007x2853: portrait UI on the inner display"
+          ],
+          "warnings": []
+        }
+      }
+    },
+    {
+      "step": "screenshot -o upright.png -d @",
+      "exit": 0,
+      "json": {
+        "ok": true,
+        "result": {
+          "path": "upright.png",
+          "display": {
+            "role": "inner",
+            "name": "LCD-1",
+            "uniqueId": "<id>",
+            "width": 2007,
+            "height": 2853,
+            "active": true,
+            "backlight": "activeOn",
+            "orientation": "rot0"
+          },
+          "width": 2007,
+          "height": 2853,
+          "lit": true,
+          "verified": [
+            "PNG written (<n> bytes)",
+            "size 2007x2853 matches the inner display (LCD-1) at rot0",
+            "image has content (100% non-black)"
+          ],
+          "warnings": []
+        }
+      }
+    },
+    {
+      "step": "rotate portrait -d @",
+      "exit": 0,
+      "json": {
+        "ok": true,
+        "result": {
+          "targetOrientation": "portrait",
+          "orientation": "portrait",
+          "interfaceOrientation": "landscape-right",
+          "activeDisplay": "inner",
+          "displayRotation": "rot90",
+          "layout": "landscape",
+          "uiFollowed": true,
+          "verified": [
+            "CoreMotion reported portrait after sending portrait",
+            "re-read device orientation: portrait",
+            "devicectl: inner display (LCD-1) at rot90",
+            "SpringBoard interface orientation: landscape-right",
+            "screenshot 2853x2007: landscape UI on the inner display"
+          ],
+          "warnings": []
+        }
+      }
+    },
+    {
+      "step": "fold -d @",
+      "exit": 0,
+      "json": {
+        "ok": true,
+        "result": {
+          "targetAngle": 0,
+          "angle": 0,
+          "posture": "folded",
+          "activeDisplay": "outer",
+          "verified": [
+            "CoreMotion reported 0° after sending 0°",
+            "devicectl: outer display (LCD) active, backlight activeOn",
+            "re-read hinge angle: 0°"
+          ]
+        }
+      }
+    },
+    {
+      "step": "hinge -d @",
+      "exit": 2,
+      "json": null
+    },
+    {
+      "step": "rotate portrait-upside-down -d @",
+      "exit": 2,
+      "json": null
+    },
+    {
+      "step": "fold -d DEADBEEF-0000-4000-8000-000000000000",
+      "exit": 1,
+      "json": {
+        "ok": false,
+        "error": "No simulator matches \"<id>\"."
+      }
+    }
+  ]
+}

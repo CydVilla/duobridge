@@ -1,0 +1,60 @@
+name: Bug report
+description: Something DuoBridge did wrong.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Remove device identifiers, phone names and personal paths before pasting anything.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: The command and its JSON output
+      render: shell
+    validations:
+      required: true
+  - type: dropdown
+    id: target
+    attributes:
+      label: Simulator or phone
+      options:
+        - Simulator
+        - Phone
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Device model
+      placeholder: iPhone Duo
+    validations:
+      required: true
+  - type: input
+    id: ios-xcode
+    attributes:
+      label: iOS and Xcode versions (released versions only)
+      placeholder: iOS 27.1, Xcode 27.1
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Output of `node dist/cli.js doctor`
+      render: json
