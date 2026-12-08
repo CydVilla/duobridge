@@ -17,6 +17,7 @@
   ],
   "scripts": {
     "build": "tsc -p . && chmod +x dist/cli.js dist/mcp.js",
+    "setup": "node scripts/setup.mjs",
     "typecheck": "tsc -p . --noEmit",
     "test": "npm run test:device && npm run test:compat && npm run test:helper && npm run test:sheet && npm run test:window-feed",
     "test:helper": "node scripts/helper-decisions-test.mjs",

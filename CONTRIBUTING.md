@@ -8,6 +8,8 @@ simulators and iPhones, including folding the iPhone Duo.
 - macOS on Apple Silicon, Node 20 or later, Xcode 27.1 or later.
 - `npm install && npm run build`
 - `node dist/cli.js doctor` shows what your Mac's Xcode and simulators support.
+- Or `npm run setup`: builds, runs `doctor`, and prints the MCP registration for each client.
+- Agents: [AGENTS.md](AGENTS.md).
 
 ## Checks before a pull request
 

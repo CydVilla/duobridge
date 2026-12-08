@@ -22,6 +22,40 @@ npm install && npm run build
 node dist/cli.js doctor
 ```
 
+## Set up with an agent
+
+Paste this to any coding agent:
+
+```text
+Set up DuoBridge for yourself: clone https://github.com/CydVilla/duobridge, run
+`npm install && npm run setup` in it, register the MCP server it prints with yourself,
+install the skill it names, then call the `devices` tool to confirm.
+```
+
+`npm run setup` builds, runs `doctor`, and prints each client's registration with this checkout's
+path filled in. It only prints; it changes no config. By hand (use your absolute path):
+
+- **Claude Code:** `claude mcp add --transport stdio --scope user duobridge -- node /absolute/path/to/duobridge/dist/mcp.js`,
+  or the JSON below in a project's `.mcp.json`.
+- **Claude Desktop:** the JSON below in `~/Library/Application Support/Claude/claude_desktop_config.json`; then quit and reopen it.
+- **Cursor:** the JSON below in `~/.cursor/mcp.json`, or `.cursor/mcp.json` in one project.
+- **Codex CLI:** `codex mcp add duobridge -- node /absolute/path/to/duobridge/dist/mcp.js`
+  (or `[mcp_servers.duobridge]` with `command` and `args` in `~/.codex/config.toml`).
+- **VS Code (Copilot):** `code --add-mcp '{"name":"duobridge","type":"stdio","command":"node","args":["/absolute/path/to/duobridge/dist/mcp.js"]}'`
+
+```json
+{
+  "mcpServers": {
+    "duobridge": { "type": "stdio", "command": "node", "args": ["/absolute/path/to/duobridge/dist/mcp.js"] }
+  }
+}
+```
+
+- **The skill** ([skill/duobridge/SKILL.md](skill/duobridge/SKILL.md)) tells an agent how to use the tools:
+  `npm run skill:install` links it for Claude Code; `npm run skill:install -- --dir DIR` for another agent's skills folder.
+- **Working on DuoBridge itself:** [AGENTS.md](AGENTS.md) (agents other than Claude Code), [CLAUDE.md](CLAUDE.md).
+- A phone also needs the config file from [Phone quick start](#phone-quick-start).
+
 ## Simulator quick start
 
 ```bash
@@ -90,23 +124,12 @@ Moving from a script beside the test run: [docs/migrating-from-a-side-script.md]
 
 ## MCP server
 
-For Claude Code in another project, add to that project's `.mcp.json` (an absolute path to this
-checkout's build):
-
-```json
-{
-  "mcpServers": {
-    "duobridge": { "type": "stdio", "command": "node", "args": ["/absolute/path/to/duobridge/dist/mcp.js"] }
-  }
-}
-```
+Registering it with a client: [Set up with an agent](#set-up-with-an-agent). It talks over stdio only.
 
 One tool set for simulators and phones: `devices`, `status`, `posture`, `session`, `snapshot`,
 `act`, `wait`, `alert`, `screenshot`, `app`, `info`, `logs`, `crashes`, `await_human`, `test_run`,
 `report`, `capabilities`. The old `simulator_*` tools are gone; their new names:
-[docs/migrating-from-a-side-script.md](docs/migrating-from-a-side-script.md#the-mcp-tools-were-renamed). It talks over stdio only. An agent skill that explains how to use them:
-[skill/duobridge/SKILL.md](skill/duobridge/SKILL.md) (`npm run skill:install` links it into
-`~/.claude/skills/`).
+[docs/migrating-from-a-side-script.md](docs/migrating-from-a-side-script.md#the-mcp-tools-were-renamed).
 
 One demo app (`runner/DemoApp`) serves both the runner's checks and the helper's UI tests
 (`runner/DemoUITests`), so a phone needs only DuoBridge's own apps installed.

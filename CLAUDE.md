@@ -183,6 +183,7 @@ Other sessions may run their own builds and tests on the same Mac at the same ti
 
 ```
 npm install && npm run build     # in your worktree, never the main checkout
+npm run setup                    # build, doctor, and print each MCP client's registration (prints only)
 npm run typecheck
 npm test                         # no device: device rules and parsing, and the CLI compatibility test
 node dist/cli.js doctor          # what this Mac's Xcode and simulators support
@@ -228,7 +229,8 @@ real config and runs aren't touched.
 - `window/` + `src/device/request-window.ts`: the request window on the Mac ([docs/request-window.md](docs/request-window.md)).
 - `xctest/DuoBridgeXCTest.swift`: the drop-in helper. `scripts/compile-check/`: callers that
   type-check it in each Swift mode.
-- `skill/duobridge/SKILL.md`: the agent skill. `scripts/install-skill.mjs`.
+- `skill/duobridge/SKILL.md`: the agent skill. `scripts/install-skill.mjs`. `scripts/setup.mjs`
+  (`npm run setup`). `AGENTS.md`: the short guide for agents that don't read this file.
 - Checks: `test/cli-compat.mjs` and `test/fixtures/cli-compat/` (master's answers),
   `test/cli-golden.mjs`, `scripts/device-selftest.mjs` and `test/fixtures/` (devicectl output from
   a real Duo, ids replaced; the helper's lines), `scripts/helper-decisions-test.mjs`,
